@@ -1,0 +1,27 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated data (reproducible via generate_deals.py)
+data/deals.csv
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
